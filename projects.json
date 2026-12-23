@@ -51,6 +51,13 @@
       "description": "Five small standalone programs, including a graph auditor, a speaker diff for RTTM files and a Markdown indexer."
     },
     {
+      "name": "btree",
+      "category": "Programs",
+      "subcategory": "Command Line",
+      "url": "https://github.com/ishaan-jindal/btree",
+      "description": "A rewrite of GNU tree in pure Blood that prints directory trees with tree's flags, sorting and colour control."
+    },
+    {
       "name": "envbro",
       "category": "Programs",
       "subcategory": "Command Line",
@@ -98,6 +105,13 @@
       "subcategory": "Developer Tools",
       "url": "https://github.com/OneNoted/blood-atoll",
       "description": "Builds, inspects and checks FAT disk images in regular files."
+    },
+    {
+      "name": "bctx",
+      "category": "Programs",
+      "subcategory": "Developer Tools",
+      "url": "https://github.com/saadel/bctx",
+      "description": "A single-binary local codebase context engine and stdio MCP server for AI coding agents with embedded SQLite/FTS5 indexing, zero unsafe, and zero FFI."
     },
     {
       "name": "blood-jmeter",
@@ -217,6 +231,13 @@
       "subcategory": "Productivity",
       "url": "https://github.com/OneNoted/blood-folio",
       "description": "An offline spreadsheet with a browser editor and command line that exchanges live formulas with XLSX and ODS."
+    },
+    {
+      "name": "homelab-services-blood",
+      "category": "Programs",
+      "subcategory": "Productivity",
+      "url": "https://github.com/turdutra/homelab-services-blood",
+      "description": "Three small homelab services ported from Python: a CalDAV bridge and an update manager for Homarr dashboards, and Immich album sync by face."
     },
     {
       "name": "Napkin",
@@ -409,10 +430,28 @@
       "description": "An early pre-alpha Remote Desktop Protocol client library, with an example viewer. Its cryptography is unaudited."
     },
     {
+      "name": "bpe",
+      "category": "Libraries",
+      "url": "https://github.com/superintelligenceco/bpe",
+      "description": "Pure-Blood tiktoken-compatible BPE tokenizer supporting cl100k_base, o200k_base, and r50k_base with parallel batch encoding and vocabulary training."
+    },
+    {
       "name": "gdblood",
       "category": "Libraries",
       "url": "https://github.com/Den1zzDev/gdblood",
       "description": "Proof-of-concept GDExtension bindings that connect Blood to Godot 4.8."
+    },
+    {
+      "name": "hnsw",
+      "category": "Libraries",
+      "url": "https://github.com/superintelligenceco/hnsw",
+      "description": "Pure-Blood SIMD-accelerated HNSW approximate nearest-neighbor vector index with f32 FMA and i8x16 sdot SQ8 quantization, flat arenas, and binary serialization."
+    },
+    {
+      "name": "humanize",
+      "category": "Libraries",
+      "url": "https://github.com/infinitytmbots/humanize.blood",
+      "description": "Formats and parses human-readable numbers, sizes and durations, and displays relative times."
     },
     {
       "name": "parla",
@@ -451,6 +490,12 @@
       "description": "Browser, operating system and device detection from user agent strings, ported from uap-go."
     },
     {
+      "name": "uuid",
+      "category": "Libraries",
+      "url": "https://github.com/superintelligenceco/uuid",
+      "description": "Zero-allocation RFC 9562 UUID (v4, v5, v7 with monotonic counter), ULID, and NanoID library with explicit Clock/Random capabilities."
+    },
+    {
       "name": "Violet Blood",
       "category": "Libraries",
       "url": "https://github.com/third774/violet-blood",
@@ -473,6 +518,12 @@
       "category": "Tooling",
       "url": "https://github.com/itsethandev/blood-flake",
       "description": "A Nix flake for the Blood compiler and standard library on x86-64 Linux."
+    },
+    {
+      "name": "blood-repl",
+      "category": "Tooling",
+      "url": "https://github.com/MoviaQ/blood-repl",
+      "description": "An interactive REPL for Blood: evaluates expressions, lets and top-level items one line at a time through blood run."
     },
     {
       "name": "BloodC",
