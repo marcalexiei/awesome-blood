@@ -415,6 +415,12 @@
       "description": "Proof-of-concept GDExtension bindings that connect Blood to Godot 4.8."
     },
     {
+      "name": "parla",
+      "category": "Libraries",
+      "url": "https://github.com/parlajs/parla-blood",
+      "description": "Experimental typed i18n: a macro reads ICU or MessageFormat 2 messages at compile time, with plurals and number grouping for each locale."
+    },
+    {
       "name": "PostShiba for Blood",
       "category": "Libraries",
       "url": "https://github.com/postshiba/postshiba-blood",
